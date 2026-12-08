@@ -1,0 +1,8 @@
+x-kilo: johon
+route: /johon/
+host: leonardozcm.github.io/manualclaw
+repo: leonardozcm/manualclaw
+branch: main
+deploy-path: GitHub Pages (pages-build-deployment)
+by: intent-19696 artex-agent
+ts: 2026-12-08T17:36Z
